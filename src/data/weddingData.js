@@ -25,6 +25,14 @@ export const weddingContent = {
       closeMenuLabel: "মেনু বন্ধ করুন",
       languageLabel: "ভাষা নির্বাচন করুন",
     },
+    entrance: {
+      eyebrow: "শুভম ও সুপর্ণা • দে পরিবারবর্গ",
+      heading: "শুভ বিবাহের সাদর আমন্ত্রণ",
+      datePlace: "২৯ জানুয়ারি, ২০২৭ • বঙ্গবীর সংঘ, কলকাতা",
+      openButton: "আমন্ত্রণপত্র খুলুন",
+      hint: "আবহ সুর সহ প্রবেশ করতে যেকোনো স্থানে স্পর্শ করুন",
+      skip: "সুর ছাড়াই প্রবেশ করুন",
+    },
     hero: {
       eyebrow: "একটি নতুন পথচলা — শুভম ও সুপর্ণা",
       heading: "শুভ বিবাহ",
@@ -148,6 +156,14 @@ export const weddingContent = {
       menuLabel: "Open menu",
       closeMenuLabel: "Close menu",
       languageLabel: "Select language",
+    },
+    entrance: {
+      eyebrow: "Subham & Suparna • The Dey Family",
+      heading: "Cordial Wedding Invitation",
+      datePlace: "29 January, 2027 • Bangabir Sangha, Kolkata",
+      openButton: "Open Invitation",
+      hint: "Tap anywhere to enter with wedding music",
+      skip: "Enter without music",
     },
     hero: {
       eyebrow: "A New Journey Together — Subham & Suparna",

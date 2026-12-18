@@ -1,22 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
-  <circle cx="32" cy="32" r="30" fill="#FFF8ED" stroke="#C5A46D" stroke-width="2.5" />
-  <circle cx="32" cy="32" r="25" stroke="#762B3D" stroke-width="1" stroke-dasharray="2.5 2.5" />
-  <!-- Mangal Ghat stylized emblem -->
+  <circle cx="32" cy="32" r="30" fill="#F9FBF9" stroke="#C89D54" stroke-width="2.5" />
+  <circle cx="32" cy="32" r="25" stroke="#1E5B63" stroke-width="1" stroke-dasharray="2.5 2.5" />
   <path
     d="M23 30C20 33 19 38 21 43C23 47 27 49 32 49C37 49 41 47 43 43C45 38 44 33 41 30H23Z"
-    fill="#762B3D"
-    stroke="#C5A46D"
+    fill="#1E5B63"
+    stroke="#C89D54"
     stroke-width="1.5"
   />
-  <path d="M25 27H39L37.5 30.5H26.5L25 27Z" fill="#C5A46D" />
-  <!-- Coconut -->
-  <ellipse cx="32" cy="23.5" rx="5.5" ry="4.5" fill="#8C5230" stroke="#C5A46D" stroke-width="1" />
-  <!-- Mango leaves -->
-  <path d="M26 26C21 23 19 19 21 17C24 18 26 22 27 26Z" fill="#6F8C63" />
-  <path d="M38 26C43 23 45 19 43 17C40 18 38 22 37 26Z" fill="#6F8C63" />
-  <path d="M29 24C26 19 26 15 28.5 14C30 16 30.5 20 30.5 24Z" fill="#84A375" />
-  <path d="M35 24C38 19 38 15 35.5 14C34 16 33.5 20 33.5 24Z" fill="#84A375" />
-  <!-- Swastika / Sindoor dot -->
-  <circle cx="32" cy="39" r="3" fill="#E5CFA4" />
-  <circle cx="32" cy="39" r="1.4" fill="#FFF8ED" />
+  <path d="M25 27H39L37.5 30.5H26.5L25 27Z" fill="#C89D54" />
+  <ellipse cx="32" cy="23.5" rx="5.5" ry="4.5" fill="#8C5230" stroke="#C89D54" stroke-width="1" />
+  <path d="M26 26C21 23 19 19 21 17C24 18 26 22 27 26Z" fill="#6F9A84" />
+  <path d="M38 26C43 23 45 19 43 17C40 18 38 22 37 26Z" fill="#6F9A84" />
+  <path d="M29 24C26 19 26 15 28.5 14C30 16 30.5 20 30.5 24Z" fill="#8CAE9B" />
+  <path d="M35 24C38 19 38 15 35.5 14C34 16 33.5 20 33.5 24Z" fill="#8CAE9B" />
+  <circle cx="32" cy="39" r="3" fill="#E8B4B8" />
+  <circle cx="32" cy="39" r="1.4" fill="#F9FBF9" />
 </svg>

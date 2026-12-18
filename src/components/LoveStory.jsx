@@ -24,7 +24,7 @@ function PortraitCard({ person, labels, PortraitComponent, accentColor, delay })
     >
       <CornerFiligree
         color={accentColor}
-        style={{ position: "absolute", top: 10, left: 10, width: 44, height: 44, opacity: 0.55 }}
+        style={{ position: "absolute", top: 10, left: 10, width: 44, height: 44, opacity: 0.65 }}
       />
       <CornerFiligree
         color={accentColor}
@@ -34,7 +34,7 @@ function PortraitCard({ person, labels, PortraitComponent, accentColor, delay })
           right: 10,
           width: 44,
           height: 44,
-          opacity: 0.55,
+          opacity: 0.65,
           transform: "scaleX(-1)",
         }}
       />
@@ -45,9 +45,9 @@ function PortraitCard({ person, labels, PortraitComponent, accentColor, delay })
           fontSize: "0.82rem",
           fontWeight: 600,
           letterSpacing: "0.04em",
-          color: "#762B3D",
-          background: "rgba(243, 216, 199, 0.48)",
-          border: "1px solid rgba(197, 164, 109, 0.42)",
+          color: "#1E5B63",
+          background: "rgba(232, 180, 184, 0.28)",
+          border: "1px solid rgba(200, 157, 84, 0.45)",
           padding: "0.28rem 0.9rem",
           borderRadius: "999px",
           marginBottom: "1rem",
@@ -64,7 +64,7 @@ function PortraitCard({ person, labels, PortraitComponent, accentColor, delay })
         <PortraitComponent />
       </motion.div>
 
-      <h3 style={{ fontSize: "clamp(1.5rem, 3vw, 1.95rem)", fontWeight: 700, color: "#762B3D" }}>
+      <h3 style={{ fontSize: "clamp(1.5rem, 3vw, 1.95rem)", fontWeight: 700, color: "#1E5B63" }}>
         {person.name}
       </h3>
 
@@ -77,17 +77,17 @@ function PortraitCard({ person, labels, PortraitComponent, accentColor, delay })
           gap: "0.45rem",
           marginTop: "0.75rem",
           fontSize: "1.02rem",
-          color: "#4A3237",
+          color: "#2C4347",
         }}
       >
         <p>
-          <strong style={{ color: "#762B3D", fontWeight: 600 }}>{labels.nameLabel}:</strong> {person.name}
+          <strong style={{ color: "#1E5B63", fontWeight: 600 }}>{labels.nameLabel}:</strong> {person.name}
         </p>
         <p>
-          <strong style={{ color: "#762B3D", fontWeight: 600 }}>{labels.fatherLabel}:</strong> {person.father}
+          <strong style={{ color: "#1E5B63", fontWeight: 600 }}>{labels.fatherLabel}:</strong> {person.father}
         </p>
         <p>
-          <strong style={{ color: "#762B3D", fontWeight: 600 }}>{labels.motherLabel}:</strong> {person.mother}
+          <strong style={{ color: "#1E5B63", fontWeight: 600 }}>{labels.motherLabel}:</strong> {person.mother}
         </p>
       </div>
 
@@ -95,7 +95,7 @@ function PortraitCard({ person, labels, PortraitComponent, accentColor, delay })
         style={{
           marginTop: "1.15rem",
           fontSize: "0.94rem",
-          color: "#6E5056",
+          color: "#577074",
           lineHeight: 1.75,
           maxWidth: "340px",
           marginInline: "auto",
@@ -123,7 +123,7 @@ export function LoveStory() {
           style={{ textAlign: "center", marginBottom: "3rem" }}
         >
           <span className="section-eyebrow">
-            <Heart size={14} color="#762B3D" fill="#D9A0A4" />
+            <Heart size={14} color="#1E5B63" fill="#E8B4B8" />
             <span>{t.eyebrow}</span>
           </span>
           <h2 className="section-heading">{t.heading}</h2>
@@ -136,14 +136,14 @@ export function LoveStory() {
             person={t.groom}
             labels={t.groom}
             PortraitComponent={GroomPortrait}
-            accentColor="#A7B59A"
+            accentColor="#8CAE9B"
             delay={0.1}
           />
           <PortraitCard
             person={t.bride}
             labels={t.bride}
             PortraitComponent={BridePortrait}
-            accentColor="#D9A0A4"
+            accentColor="#E8B4B8"
             delay={0.22}
           />
         </div>
