@@ -1,8 +1,7 @@
 export const MAP_DIRECTIONS_URL =
   "https://www.google.com/maps/dir//Bangabir+Sangha,+7,+Pagla+Danga+Rd,+Tangra,+Kolkata,+West+Bengal+700015/@22.5354273,88.3473527,24506m/data=!3m1!1e3!4m8!4m7!1m0!1m5!1m1!1s0x3a02768476f791d7:0xf3414fa313bfe565!2m2!1d88.3966107!2d22.5562122!5m1!1e2?entry=ttu&g_ep=EgoyMDI2MTIxNS4wIKXMDSoASAFQAw%3D%3D";
 
-export const WEDDING_TARGET_ISO = "2027-01-29T00:00:00";
-export const RECEPTION_TARGET_ISO = "2027-01-31T00:00:00";
+export const WEDDING_TARGET_ISO = "2027-01-29T19:00:00";
 
 export const weddingContent = {
   bn: {
@@ -42,7 +41,6 @@ export const weddingContent = {
       subtitle:
         "দুটি হৃদয়ের একসাথে পথচলা শুরু হোক ভালোবাসা, বিশ্বাস আর অনন্ত সুখের বন্ধনে।",
       primaryDateCta: "শুভ বিবাহ (সাদর আমন্ত্রণ): ২৯ জানুয়ারি, ২০২৭",
-      secondaryDateNote: "শুভ বৌভাত: ৩১ জানুয়ারি, ২০২৭ (রবিবার)",
       scrollHint: "নিচে স্ক্রল করুন",
     },
     story: {
@@ -78,13 +76,10 @@ export const weddingContent = {
       primaryPill: "শুক্রবার • শুভ পরিণয় উৎসব",
       primaryDescription:
         "শাঁখের ধ্বনি, উলু আর মঙ্গল আলোর মাঝে দুটি হৃদয়ের চিরন্তন মিলনের দিন।",
-      secondaryNote: "শুভ বৌভাত: ৩১ জানুয়ারি, ২০২৭ (রবিবার)",
       calendarMonthTitle: "জানুয়ারি ২০২৭",
       calendarWeekdays: ["রবি", "সোম", "মঙ্গল", "বুধ", "বৃহঃ", "শুক্র", "শনি"],
       weddingSealLabel: "বিবাহ",
-      receptionSealLabel: "বৌভাত",
       legendWedding: "২৯ জানুয়ারি — শুভ বিবাহ (সাদর আমন্ত্রণ)",
-      legendReception: "৩১ জানুয়ারি — শুভ বৌভাত",
     },
     venue: {
       eyebrow: "শুভ পরিণয় ও প্রীতিভোজ উৎসব",
@@ -98,7 +93,6 @@ export const weddingContent = {
       mapButton: "গুগল ম্যাপে স্থানটি দেখুন",
       hospitalityNote:
         "সন্ধ্যার আলপনা, প্রদীপের আলো আর প্রীতিভোজে আপনাদের সাদর অপেক্ষায়।",
-      secondaryQuietNote: "অন্যান্য অনুষ্ঠান: শুভ বৌভাত — ৩১ জানুয়ারি, ২০২৭ (রবিবার)",
     },
     invitation: {
       eyebrow: "সাদর আমন্ত্রণপত্র",
@@ -108,9 +102,6 @@ export const weddingContent = {
       primaryPillTitle: "শুভ বিবাহ • সাদর আমন্ত্রণ",
       primaryPillDate: "২৯ জানুয়ারি, ২০২৭",
       primaryPillDay: "শুক্রবার",
-      secondaryPillTitle: "শুভ বৌভাত",
-      secondaryPillDate: "৩১ জানুয়ারি, ২০২৭",
-      secondaryPillDay: "রবিবার",
       signOff: "বিনীত নিবেদক — দে পরিবারবর্গ",
     },
     countdown: {
@@ -124,9 +115,6 @@ export const weddingContent = {
         seconds: "সেকেন্ড",
       },
       arrivedMessage: "শুভ বিবাহের মঙ্গলক্ষণ উপস্থিত!",
-      secondaryPrefix: "শুভ বৌভাত — ৩১ জানুয়ারি, ২০২৭",
-      secondaryDaysLeft: "দিন বাকি",
-      secondaryArrived: "শুভ বৌভাত আজ",
     },
     footer: {
       quote:
@@ -174,7 +162,6 @@ export const weddingContent = {
       subtitle:
         "May the journey of two hearts walking together begin in a bond of love, trust, and eternal happiness.",
       primaryDateCta: "Wedding Ceremony (Cordial Invitation): 29 January, 2027",
-      secondaryDateNote: "Wedding Reception: 31 January, 2027 (Sunday)",
       scrollHint: "Scroll Down",
     },
     story: {
@@ -210,13 +197,10 @@ export const weddingContent = {
       primaryPill: "Friday • Wedding Celebration",
       primaryDescription:
         "Beneath the resonance of conch shells and sacred lamps, two souls step into a lifelong promise.",
-      secondaryNote: "Wedding Reception: 31 January, 2027 (Sunday)",
       calendarMonthTitle: "January 2027",
       calendarWeekdays: ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"],
       weddingSealLabel: "Wedding",
-      receptionSealLabel: "Reception",
       legendWedding: "29 January — Wedding Ceremony (Cordial Invitation)",
-      legendReception: "31 January — Wedding Reception",
     },
     venue: {
       eyebrow: "Grand Wedding Celebration",
@@ -230,8 +214,6 @@ export const weddingContent = {
       mapButton: "View Location on Google Maps",
       hospitalityNote:
         "Amidst glowing pradips, marigold garlands, and festive hospitality, we await your presence.",
-      secondaryQuietNote:
-        "Following Event: Wedding Reception — 31 January, 2027 (Sunday)",
     },
     invitation: {
       eyebrow: "Cordial Family Note",
@@ -241,9 +223,6 @@ export const weddingContent = {
       primaryPillTitle: "Wedding Ceremony • Cordial Invitation",
       primaryPillDate: "29 January, 2027",
       primaryPillDay: "Friday",
-      secondaryPillTitle: "Wedding Reception",
-      secondaryPillDate: "31 January, 2027",
-      secondaryPillDay: "Sunday",
       signOff: "Warmly Invited By — The Dey Family",
     },
     countdown: {
@@ -257,9 +236,6 @@ export const weddingContent = {
         seconds: "Seconds",
       },
       arrivedMessage: "The auspicious wedding day has arrived!",
-      secondaryPrefix: "Wedding Reception — 31 January, 2027",
-      secondaryDaysLeft: "days remaining",
-      secondaryArrived: "Reception today",
     },
     footer: {
       quote:

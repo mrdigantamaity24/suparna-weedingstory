@@ -19,12 +19,12 @@ export function FamilyInvitation() {
           transition={{ duration: 0.8 }}
           className="parchment-card invitation-card"
         >
-          <CornerFiligree style={{ position: "absolute", top: 14, left: 14, width: 56, height: 56, opacity: 0.7 }} />
+          <CornerFiligree style={{ position: "absolute", top: 14, left: 14, width: 56, height: 56, opacity: 0.68 }} />
           <CornerFiligree
-            style={{ position: "absolute", top: 14, right: 14, width: 56, height: 56, opacity: 0.7, transform: "scaleX(-1)" }}
+            style={{ position: "absolute", top: 14, right: 14, width: 56, height: 56, opacity: 0.68, transform: "scaleX(-1)" }}
           />
           <CornerFiligree
-            style={{ position: "absolute", bottom: 14, left: 14, width: 56, height: 56, opacity: 0.7, transform: "scaleY(-1)" }}
+            style={{ position: "absolute", bottom: 14, left: 14, width: 56, height: 56, opacity: 0.68, transform: "scaleY(-1)" }}
           />
           <CornerFiligree
             style={{
@@ -33,7 +33,7 @@ export function FamilyInvitation() {
               right: 14,
               width: 56,
               height: 56,
-              opacity: 0.7,
+              opacity: 0.68,
               transform: "scale(-1, -1)",
             }}
           />
@@ -43,7 +43,7 @@ export function FamilyInvitation() {
           </div>
 
           <span className="section-eyebrow">
-            <MailOpen size={14} color="#1E5B63" />
+            <MailOpen size={14} color="#762B3D" />
             <span>{t.eyebrow}</span>
           </span>
 
@@ -61,15 +61,9 @@ export function FamilyInvitation() {
               <span className="inv-pill-val font-serif-bn">{t.primaryPillDate}</span>
               <span className="inv-pill-day">{t.primaryPillDay}</span>
             </div>
-
-            <div className="inv-pill subtle">
-              <span className="inv-pill-label">{t.secondaryPillTitle}</span>
-              <span className="inv-pill-val font-serif-bn">{t.secondaryPillDate}</span>
-              <span className="inv-pill-day">{t.secondaryPillDay}</span>
-            </div>
           </div>
 
-          <div className="font-serif-bn" style={{ marginTop: "1.75rem", fontSize: "1.18rem", fontWeight: 600, color: "#1E5B63" }}>
+          <div className="font-serif-bn" style={{ marginTop: "1.75rem", fontSize: "1.18rem", fontWeight: 600, color: "#762B3D" }}>
             {t.signOff}
           </div>
         </motion.div>
@@ -90,7 +84,7 @@ export function FamilyInvitation() {
           margin-top: 1.15rem;
           font-size: clamp(1.04rem, 2.2vw, 1.22rem);
           line-height: 1.95;
-          color: #2C4347;
+          color: #4A3237;
           max-width: 640px;
           margin-inline: auto;
         }
@@ -107,39 +101,39 @@ export function FamilyInvitation() {
           align-items: center;
           padding: 0.9rem 1.75rem;
           border-radius: 18px;
-          background: rgba(255, 255, 255, 0.88);
-          border: 1px dashed rgba(200, 157, 84, 0.58);
+          background: rgba(255, 253, 249, 0.85);
+          border: 1px dashed rgba(197, 164, 109, 0.55);
           min-width: 220px;
         }
         .inv-pill.highlight {
-          background: linear-gradient(135deg, #E2F0ED 0%, #F7FBF9 55%, #F8E9EC 100%);
-          border: 2px solid #C89D54;
-          box-shadow: 0 12px 26px -10px rgba(30, 91, 99, 0.16);
+          background: linear-gradient(135deg, #762B3D 0%, #541B29 100%);
+          border: 2px solid #C5A46D;
+          box-shadow: 0 12px 26px -10px rgba(118, 43, 61, 0.45);
         }
         .inv-pill.highlight .inv-pill-label {
-          color: #26646C;
+          color: #F6E2BA;
         }
         .inv-pill.highlight .inv-pill-val {
-          color: #134047;
+          color: #FFF8ED;
           font-size: 1.42rem;
         }
         .inv-pill.highlight .inv-pill-day {
-          color: #4B6569;
+          color: #F3D8C7;
         }
         .inv-pill-label {
           font-size: 0.84rem;
           font-weight: 600;
-          color: #577074;
+          color: #8A5D65;
         }
         .inv-pill-val {
           font-size: 1.2rem;
           font-weight: 700;
-          color: #1E5B63;
+          color: #762B3D;
           margin-top: 0.15rem;
         }
         .inv-pill-day {
           font-size: 0.8rem;
-          color: #577074;
+          color: #6E5056;
         }
         @media (max-width: 640px) {
           .invitation-card {

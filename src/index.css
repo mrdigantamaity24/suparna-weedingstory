@@ -1,33 +1,29 @@
 :root {
-  --ivory: #f9fbf9;
-  --ivory-deep: #eff5f3;
-  --teal: #1e5b63;
-  --teal-dark: #134047;
-  --teal-ink: #1d363a;
-  --maroon: #1e5b63;
-  --maroon-dark: #134047;
-  --maroon-ink: #1d363a;
-  --muted-rose: #e8b4b8;
-  --rose: #e8b4b8;
-  --lotus-deep: #c47681;
-  --antique-gold: #c89d54;
-  --gold: #c89d54;
-  --gold-soft: #e7cfa0;
-  --sage-green: #8cae9b;
-  --sage: #8cae9b;
-  --sage-deep: #5e8271;
-  --soft-peach: #f5dfe1;
-  --peach: #f5dfe1;
-  --body-ink: #2c4347;
-  --muted-ink: #577074;
-  --text-main: #1d363a;
-  --text-muted: #577074;
-  --border-gold: rgba(200, 157, 84, 0.48);
+  --ivory: #fff8ed;
+  --ivory-deep: #f9efe0;
+  --maroon: #762b3d;
+  --maroon-dark: #541b29;
+  --maroon-ink: #3e1f27;
+  --muted-rose: #d9a0a4;
+  --rose: #d9a0a4;
+  --antique-gold: #c5a46d;
+  --gold: #c5a46d;
+  --gold-soft: #e5cfa4;
+  --sage-green: #a7b59a;
+  --sage: #a7b59a;
+  --sage-deep: #6e8061;
+  --soft-peach: #f3d8c7;
+  --peach: #f3d8c7;
+  --body-ink: #4a3237;
+  --muted-ink: #72555b;
+  --text-main: #3e1f27;
+  --text-muted: #72555b;
+  --border-gold: rgba(197, 164, 109, 0.45);
   --font-serif-bn: "Noto Serif Bengali", Georgia, serif;
   --font-sans-bn: "Noto Sans Bengali", system-ui, -apple-system, sans-serif;
   --font-serif-en: "Cormorant Garamond", Georgia, serif;
-  --shadow-card: 0 18px 48px -16px rgba(30, 91, 99, 0.12), 0 4px 16px -4px rgba(200, 157, 84, 0.18);
-  --shadow-royal: 0 26px 64px -18px rgba(19, 64, 71, 0.22), 0 8px 24px -6px rgba(200, 157, 84, 0.25);
+  --shadow-card: 0 18px 48px -16px rgba(118, 43, 61, 0.14), 0 4px 16px -4px rgba(197, 164, 109, 0.18);
+  --shadow-royal: 0 28px 70px -18px rgba(72, 20, 34, 0.42), 0 8px 24px -6px rgba(197, 164, 109, 0.25);
 }
 
 *,
@@ -135,6 +131,7 @@ svg {
 }
 
 @media (max-width: 480px) {
+
   .container-narrow,
   .container-wide {
     padding-inline: 0.9rem;
@@ -154,16 +151,16 @@ svg {
 
 .section-eyebrow {
   letter-spacing: 0.04em;
-  color: var(--teal);
-  background: rgba(232, 180, 184, 0.28);
-  border: 1px solid rgba(200, 157, 84, 0.48);
+  color: var(--maroon);
+  background: rgba(243, 216, 199, 0.45);
+  border: 1px solid rgba(197, 164, 109, 0.45);
   border-radius: 999px;
   align-items: center;
   gap: 0.48rem;
   max-width: 100%;
   padding: 0.35rem 1rem;
   font-size: 0.85rem;
-  font-weight: 600;
+  font-weight: 500;
   display: inline-flex;
 }
 
@@ -175,7 +172,7 @@ html[data-lang="en"] .section-eyebrow {
 
 .section-heading {
   font-family: var(--font-serif-bn);
-  color: var(--teal);
+  color: var(--maroon);
   margin-top: 0.85rem;
   font-size: clamp(1.75rem, 4.4vw, 2.9rem);
   font-weight: 700;
@@ -192,8 +189,8 @@ html[data-lang="en"] .section-eyebrow {
 
 .parchment-card {
   box-shadow: var(--shadow-card);
-  background: linear-gradient(155deg, rgba(255, 255, 255, 0.96) 0%, rgba(242, 247, 245, 0.92) 100%);
-  border: 1px solid rgba(200, 157, 84, 0.48);
+  background: linear-gradient(155deg, rgba(255, 252, 245, 0.96) 0%, rgba(250, 239, 224, 0.92) 100%);
+  border: 1px solid rgba(197, 164, 109, 0.45);
   border-radius: 26px;
   position: relative;
   overflow: hidden;
@@ -202,7 +199,7 @@ html[data-lang="en"] .section-eyebrow {
 .parchment-card::after {
   content: "";
   pointer-events: none;
-  border: 1px dashed rgba(200, 157, 84, 0.4);
+  border: 1px dashed rgba(197, 164, 109, 0.38);
   border-radius: 19px;
   position: absolute;
   inset: 9px;
@@ -230,15 +227,15 @@ html[data-lang="en"] .section-eyebrow {
 
 .wash-ivory-peach {
   background:
-    radial-gradient(circle at 12% 20%, rgba(232, 180, 184, 0.28) 0%, transparent 45%),
-    radial-gradient(circle at 88% 80%, rgba(140, 174, 155, 0.22) 0%, transparent 45%),
+    radial-gradient(circle at 12% 20%, rgba(243, 216, 199, 0.55) 0%, transparent 45%),
+    radial-gradient(circle at 88% 80%, rgba(167, 181, 154, 0.25) 0%, transparent 45%),
     var(--ivory);
 }
 
 .wash-sage-rose {
   background:
-    radial-gradient(circle at 85% 18%, rgba(232, 180, 184, 0.28) 0%, transparent 46%),
-    radial-gradient(circle at 14% 78%, rgba(140, 174, 155, 0.24) 0%, transparent 48%),
+    radial-gradient(circle at 85% 18%, rgba(217, 160, 164, 0.26) 0%, transparent 46%),
+    radial-gradient(circle at 14% 78%, rgba(167, 181, 154, 0.28) 0%, transparent 48%),
     var(--ivory);
 }
 
@@ -248,9 +245,9 @@ html[data-lang="en"] .section-eyebrow {
   justify-content: center;
   gap: 0.45rem;
   font-size: 0.88rem;
-  color: var(--muted-ink);
-  background: rgba(255, 255, 255, 0.82);
-  border: 1px dashed rgba(200, 157, 84, 0.5);
+  color: #6e5056;
+  background: rgba(255, 253, 249, 0.78);
+  border: 1px dashed rgba(197, 164, 109, 0.45);
   border-radius: 999px;
   padding: 0.3rem 0.95rem;
 }
@@ -264,12 +261,12 @@ html[data-lang="en"] .section-eyebrow {
 }
 
 ::-webkit-scrollbar-thumb {
-  background: rgba(30, 91, 99, 0.32);
+  background: rgba(118, 43, 61, 0.35);
   border-radius: 999px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: rgba(30, 91, 99, 0.55);
+  background: rgba(118, 43, 61, 0.58);
 }
 
 :focus-visible {

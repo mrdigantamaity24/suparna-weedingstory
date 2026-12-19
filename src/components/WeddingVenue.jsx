@@ -24,8 +24,8 @@ export function WeddingVenue() {
       style={{
         position: "relative",
         overflow: "hidden",
-        background: "linear-gradient(165deg, #E8F2EF 0%, #F9FBF9 52%, #F8EAEB 100%)",
-        color: "#1D363A",
+        background: "linear-gradient(165deg, #541B29 0%, #762B3D 48%, #5D1F2E 100%)",
+        color: "#FFF8ED",
       }}
     >
       <div
@@ -35,7 +35,7 @@ export function WeddingVenue() {
           inset: 0,
           pointerEvents: "none",
           background:
-            "radial-gradient(circle at 20% 20%, rgba(200, 157, 84, 0.16) 0%, transparent 45%), radial-gradient(circle at 82% 78%, rgba(232, 180, 184, 0.28) 0%, transparent 46%)",
+            "radial-gradient(circle at 20% 20%, rgba(197, 164, 109, 0.22) 0%, transparent 45%), radial-gradient(circle at 82% 78%, rgba(217, 160, 164, 0.2) 0%, transparent 46%)",
         }}
       />
 
@@ -43,16 +43,16 @@ export function WeddingVenue() {
         <motion.div
           key={idx}
           aria-hidden="true"
-          animate={{ y: [0, -12, 0], rotate: [0, 15, 0], opacity: [0.45, 0.85, 0.45] }}
+          animate={{ y: [0, -12, 0], rotate: [0, 15, 0], opacity: [0.35, 0.72, 0.35] }}
           transition={{ duration: 4.5 + idx * 0.5, repeat: Infinity, delay: fl.delay, ease: "easeInOut" }}
           style={{ position: "absolute", left: fl.left, top: fl.top, pointerEvents: "none" }}
         >
           <svg width="26" height="26" viewBox="0 0 28 28" fill="none">
-            <circle cx="14" cy="7" r="4" fill="#C89D54" fillOpacity="0.5" />
-            <circle cx="21" cy="14" r="4" fill="#E8B4B8" fillOpacity="0.65" />
-            <circle cx="14" cy="21" r="4" fill="#8CAE9B" fillOpacity="0.55" />
-            <circle cx="7" cy="14" r="4" fill="#E8B4B8" fillOpacity="0.65" />
-            <circle cx="14" cy="14" r="2.8" fill="#1E5B63" fillOpacity="0.65" />
+            <circle cx="14" cy="7" r="4" fill="#E5CFA4" fillOpacity="0.45" />
+            <circle cx="21" cy="14" r="4" fill="#D9A0A4" fillOpacity="0.45" />
+            <circle cx="14" cy="21" r="4" fill="#E5CFA4" fillOpacity="0.45" />
+            <circle cx="7" cy="14" r="4" fill="#D9A0A4" fillOpacity="0.45" />
+            <circle cx="14" cy="14" r="2.8" fill="#FFF8ED" fillOpacity="0.7" />
           </svg>
         </motion.div>
       ))}
@@ -65,12 +65,36 @@ export function WeddingVenue() {
           transition={{ duration: 0.55 }}
           style={{ textAlign: "center", marginBottom: "2.5rem" }}
         >
-          <span className="section-eyebrow">
-            <Sparkles size={14} color="#C89D54" />
+          <span
+            style={{
+              display: "inline-flex",
+              alignItems: "center",
+              gap: "0.5rem",
+              padding: "0.38rem 1.15rem",
+              borderRadius: "999px",
+              background: "rgba(197, 164, 109, 0.18)",
+              border: "1px solid rgba(229, 207, 164, 0.55)",
+              color: "#F6E2BA",
+              fontSize: "0.88rem",
+              fontWeight: 600,
+              letterSpacing: "0.05em",
+            }}
+          >
+            <Sparkles size={14} color="#E7C88B" />
             <span>{t.eyebrow}</span>
           </span>
-          <h2 className="section-heading">{t.heading}</h2>
-          <AlpanaDivider />
+          <h2
+            style={{
+              fontSize: "clamp(2.15rem, 4.8vw, 3.35rem)",
+              fontWeight: 700,
+              color: "#FFF8ED",
+              marginTop: "0.85rem",
+              lineHeight: 1.28,
+            }}
+          >
+            {t.heading}
+          </h2>
+          <AlpanaDivider color="#E5CFA4" accent="#F3D8C7" />
         </motion.div>
 
         <motion.div
@@ -80,24 +104,24 @@ export function WeddingVenue() {
           transition={{ duration: 0.85, ease: "easeOut" }}
           className="reception-royal-card"
         >
-          <CornerFiligree color="#C89D54" style={{ position: "absolute", top: 14, left: 14, width: 54, height: 54, opacity: 0.82 }} />
+          <CornerFiligree color="#E5CFA4" style={{ position: "absolute", top: 14, left: 14, width: 54, height: 54, opacity: 0.78 }} />
           <CornerFiligree
-            color="#C89D54"
-            style={{ position: "absolute", top: 14, right: 14, width: 54, height: 54, opacity: 0.82, transform: "scaleX(-1)" }}
+            color="#E5CFA4"
+            style={{ position: "absolute", top: 14, right: 14, width: 54, height: 54, opacity: 0.78, transform: "scaleX(-1)" }}
           />
           <CornerFiligree
-            color="#C89D54"
-            style={{ position: "absolute", bottom: 14, left: 14, width: 54, height: 54, opacity: 0.82, transform: "scaleY(-1)" }}
+            color="#E5CFA4"
+            style={{ position: "absolute", bottom: 14, left: 14, width: 54, height: 54, opacity: 0.78, transform: "scaleY(-1)" }}
           />
           <CornerFiligree
-            color="#C89D54"
+            color="#E5CFA4"
             style={{
               position: "absolute",
               bottom: 14,
               right: 14,
               width: 54,
               height: 54,
-              opacity: 0.82,
+              opacity: 0.78,
               transform: "scale(-1, -1)",
             }}
           />
@@ -115,12 +139,12 @@ export function WeddingVenue() {
                 alignItems: "center",
                 justifyContent: "center",
                 gap: "0.5rem",
-                color: "#26646C",
+                color: "#E8CC93",
                 fontSize: "0.95rem",
                 fontWeight: 600,
               }}
             >
-              <CalendarCheck2 size={18} color="#C89D54" />
+              <CalendarCheck2 size={18} />
               <span>{t.dateBannerLabel}</span>
             </div>
             <div className="reception-date-big font-serif-bn">{t.dateBannerValue}</div>
@@ -137,23 +161,23 @@ export function WeddingVenue() {
 
             <div className="reception-details-box">
               <div className="venue-badge">
-                <Home size={18} color="#1E5B63" />
+                <Home size={18} color="#762B3D" />
                 <span>{t.venueBadge}</span>
               </div>
 
               <h3 className="venue-title">{t.venueName}</h3>
 
               <div className="address-block">
-                <MapPin size={21} color="#C89D54" style={{ flexShrink: 0, marginTop: "0.2rem" }} />
+                <MapPin size={21} color="#C5A46D" style={{ flexShrink: 0, marginTop: "0.2rem" }} />
                 <div>
-                  <div style={{ fontSize: "0.84rem", color: "#577074", fontWeight: 600, marginBottom: "0.2rem" }}>
+                  <div style={{ fontSize: "0.84rem", color: "#8A5D65", fontWeight: 600, marginBottom: "0.2rem" }}>
                     {t.addressLabel}
                   </div>
                   <p className="address-text">{t.fullAddress}</p>
                 </div>
               </div>
 
-              <p style={{ marginTop: "1rem", fontSize: "0.92rem", color: "#577074", lineHeight: 1.7 }}>
+              <p style={{ marginTop: "1rem", fontSize: "0.92rem", color: "#6E5056", lineHeight: 1.7 }}>
                 {t.hospitalityNote}
               </p>
 
@@ -172,18 +196,14 @@ export function WeddingVenue() {
               </div>
             </div>
           </div>
-
-          <p style={{ textAlign: "center", marginTop: "1.5rem", fontSize: "0.85rem", color: "#577074" }}>
-            {t.secondaryQuietNote}
-          </p>
         </motion.div>
       </div>
 
       <style>{`
         .reception-royal-card {
           position: relative;
-          background: linear-gradient(155deg, rgba(255, 255, 255, 0.97) 0%, rgba(242, 248, 246, 0.95) 100%);
-          border: 1.5px solid rgba(200, 157, 84, 0.72);
+          background: linear-gradient(155deg, rgba(64, 19, 30, 0.92) 0%, rgba(92, 29, 45, 0.96) 100%);
+          border: 1.5px solid rgba(197, 164, 109, 0.72);
           border-radius: 30px;
           padding: 2.6rem 2.4rem;
           box-shadow: var(--shadow-royal);
@@ -193,24 +213,23 @@ export function WeddingVenue() {
           position: absolute;
           inset: 10px;
           border-radius: 22px;
-          border: 1px dashed rgba(200, 157, 84, 0.45);
+          border: 1px dashed rgba(229, 207, 164, 0.38);
           pointer-events: none;
         }
         .reception-date-banner {
           text-align: center;
           padding: 1.15rem 1.5rem;
           border-radius: 20px;
-          background: linear-gradient(135deg, #E2F0ED 0%, #F7FBF9 55%, #F8E9EC 100%);
-          border: 1.5px solid #C89D54;
+          background: linear-gradient(135deg, rgba(197, 164, 109, 0.16), rgba(217, 160, 164, 0.1));
+          border: 1px solid rgba(229, 207, 164, 0.45);
           max-width: 680px;
           margin-inline: auto;
           margin-bottom: 2.2rem;
-          box-shadow: 0 12px 28px -12px rgba(30, 91, 99, 0.16);
         }
         .reception-date-big {
           font-size: clamp(2rem, 4.8vw, 3.15rem);
           font-weight: 700;
-          color: #134047;
+          color: #FFF8ED;
           line-height: 1.24;
           margin-top: 0.35rem;
         }
@@ -225,20 +244,20 @@ export function WeddingVenue() {
         .reception-illustration-wrap {
           border-radius: 22px;
           overflow: hidden;
-          border: 1.5px solid rgba(200, 157, 84, 0.65);
-          box-shadow: 0 18px 40px -14px rgba(19, 64, 71, 0.25);
+          border: 1.5px solid rgba(197, 164, 109, 0.52);
+          box-shadow: 0 20px 44px -12px rgba(24, 5, 10, 0.55);
         }
         .reception-house-svg {
           width: 100%;
           height: auto;
         }
         .reception-details-box {
-          background: linear-gradient(155deg, rgba(255, 255, 255, 0.98) 0%, rgba(250, 241, 242, 0.94) 100%);
-          color: #1D363A;
+          background: linear-gradient(155deg, rgba(255, 250, 240, 0.96) 0%, rgba(249, 238, 222, 0.94) 100%);
+          color: #3E1F27;
           border-radius: 24px;
-          border: 1.5px solid rgba(200, 157, 84, 0.62);
+          border: 1.5px solid #C5A46D;
           padding: 2rem 1.8rem;
-          box-shadow: 0 16px 36px -14px rgba(30, 91, 99, 0.14);
+          box-shadow: 0 20px 42px -14px rgba(28, 6, 12, 0.5);
         }
         .venue-badge {
           display: inline-flex;
@@ -246,9 +265,9 @@ export function WeddingVenue() {
           gap: 0.45rem;
           font-size: 0.85rem;
           font-weight: 700;
-          color: #1E5B63;
-          background: rgba(232, 180, 184, 0.32);
-          border: 1px solid rgba(200, 157, 84, 0.5);
+          color: #762B3D;
+          background: rgba(243, 216, 199, 0.55);
+          border: 1px solid rgba(197, 164, 109, 0.45);
           padding: 0.28rem 0.95rem;
           border-radius: 999px;
           margin-bottom: 0.85rem;
@@ -256,7 +275,7 @@ export function WeddingVenue() {
         .venue-title {
           font-size: clamp(1.5rem, 3.2vw, 2.05rem);
           font-weight: 700;
-          color: #1E5B63;
+          color: #762B3D;
           line-height: 1.3;
         }
         .address-block {
@@ -266,13 +285,13 @@ export function WeddingVenue() {
           margin-top: 1.15rem;
           padding: 1rem 1.1rem;
           border-radius: 16px;
-          background: rgba(249, 251, 249, 0.9);
-          border: 1px dashed rgba(200, 157, 84, 0.55);
+          background: rgba(255, 253, 249, 0.85);
+          border: 1px dashed rgba(197, 164, 109, 0.55);
         }
         .address-text {
           font-size: 1.02rem;
           font-weight: 500;
-          color: #2C4347;
+          color: #4A3237;
           line-height: 1.65;
         }
         .map-cta-button {
@@ -283,12 +302,12 @@ export function WeddingVenue() {
           width: 100%;
           padding: 0.92rem 1.5rem;
           border-radius: 999px;
-          background: linear-gradient(135deg, #1E5B63 0%, #134047 100%);
-          color: #F9FBF9;
-          border: 1.5px solid #C89D54;
+          background: linear-gradient(135deg, #762B3D 0%, #541B29 100%);
+          color: #FFF8ED;
+          border: 1.5px solid #C5A46D;
           font-size: 1.04rem;
           font-weight: 700;
-          box-shadow: 0 12px 26px -8px rgba(30, 91, 99, 0.35);
+          box-shadow: 0 12px 26px -8px rgba(118, 43, 61, 0.45);
         }
         @media (max-width: 900px) {
           .reception-royal-card {

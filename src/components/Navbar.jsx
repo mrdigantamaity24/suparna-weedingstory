@@ -37,11 +37,11 @@ export function Navbar() {
         right: 0,
         zIndex: 50,
         transition: "background-color 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease",
-        backgroundColor: scrolled ? "rgba(249, 251, 249, 0.92)" : "transparent",
+        backgroundColor: scrolled ? "rgba(255, 248, 237, 0.92)" : "transparent",
         backdropFilter: scrolled ? "blur(12px)" : "none",
         WebkitBackdropFilter: scrolled ? "blur(12px)" : "none",
-        borderBottom: scrolled ? "1px solid rgba(200, 157, 84, 0.34)" : "1px solid transparent",
-        boxShadow: scrolled ? "0 8px 28px -12px rgba(30, 91, 99, 0.14)" : "none",
+        borderBottom: scrolled ? "1px solid rgba(197, 164, 109, 0.32)" : "1px solid transparent",
+        boxShadow: scrolled ? "0 8px 28px -12px rgba(118, 43, 61, 0.12)" : "none",
       }}
     >
       <nav
@@ -75,7 +75,7 @@ export function Navbar() {
                 style={{
                   fontSize: "0.95rem",
                   fontWeight: 500,
-                  color: "#1D363A",
+                  color: "#4A252E",
                   position: "relative",
                   paddingBlock: "0.25rem",
                   transition: "color 0.2s ease",
@@ -96,16 +96,16 @@ export function Navbar() {
               display: "inline-flex",
               alignItems: "center",
               borderRadius: "999px",
-              border: `1px solid ${scrolled ? "rgba(30, 91, 99, 0.26)" : "rgba(200, 157, 84, 0.6)"}`,
-              background: scrolled ? "rgba(249, 251, 249, 0.94)" : "rgba(249, 251, 249, 0.82)",
-              color: "#1E5B63",
+              border: `1px solid ${scrolled ? "rgba(118, 43, 61, 0.25)" : "rgba(197, 164, 109, 0.6)"}`,
+              background: scrolled ? "rgba(255, 248, 237, 0.92)" : "rgba(255, 248, 237, 0.8)",
+              color: "#762B3D",
               backdropFilter: "blur(8px)",
               paddingInline: "0.58rem 0.45rem",
               height: "2.05rem",
               gap: "0.28rem",
             }}
           >
-            <Globe size={14} color="#1E5B63" style={{ flexShrink: 0, pointerEvents: "none" }} />
+            <Globe size={14} color="#762B3D" style={{ flexShrink: 0, pointerEvents: "none" }} />
             <select
               aria-label={t.languageLabel}
               value={lang}
@@ -116,7 +116,7 @@ export function Navbar() {
                 WebkitAppearance: "none",
                 background: "transparent",
                 border: "none",
-                color: "#1E5B63",
+                color: "#762B3D",
                 fontSize: "0.8rem",
                 fontWeight: 600,
                 paddingRight: "1.05rem",
@@ -130,7 +130,7 @@ export function Navbar() {
             </select>
             <ChevronDown
               size={13}
-              color="#1E5B63"
+              color="#762B3D"
               style={{ position: "absolute", right: "0.48rem", pointerEvents: "none" }}
             />
           </div>
@@ -150,9 +150,9 @@ export function Navbar() {
               width: "2.15rem",
               height: "2.15rem",
               borderRadius: "999px",
-              border: "1px solid rgba(30, 91, 99, 0.28)",
-              background: "rgba(249, 251, 249, 0.92)",
-              color: "#1E5B63",
+              border: "1px solid rgba(118, 43, 61, 0.25)",
+              background: "rgba(255, 248, 237, 0.9)",
+              color: "#762B3D",
             }}
           >
             {menuOpen ? <X size={17} /> : <Menu size={17} />}
@@ -168,9 +168,9 @@ export function Navbar() {
             exit={{ opacity: 0, y: -12 }}
             transition={{ duration: 0.22 }}
             style={{
-              backgroundColor: "rgba(249, 251, 249, 0.98)",
-              borderBottom: "1px solid rgba(200, 157, 84, 0.45)",
-              boxShadow: "0 18px 36px -14px rgba(30, 91, 99, 0.18)",
+              backgroundColor: "rgba(255, 248, 237, 0.98)",
+              borderBottom: "1px solid rgba(197, 164, 109, 0.45)",
+              boxShadow: "0 18px 36px -14px rgba(118, 43, 61, 0.18)",
               padding: "0.75rem 1.25rem 1.25rem",
             }}
           >
@@ -195,8 +195,8 @@ export function Navbar() {
                       borderRadius: "12px",
                       fontSize: "1.02rem",
                       fontWeight: 500,
-                      color: "#1E5B63",
-                      backgroundColor: "rgba(232, 180, 184, 0.22)",
+                      color: "#762B3D",
+                      backgroundColor: "rgba(243, 216, 199, 0.28)",
                     }}
                   >
                     {item.label}
@@ -210,7 +210,7 @@ export function Navbar() {
 
       <style>{`
         .nav-link-item:hover {
-          color: #1E5B63 !important;
+          color: #762B3D !important;
         }
         .nav-link-item::after {
           content: '';
@@ -219,15 +219,15 @@ export function Navbar() {
           bottom: 0;
           width: 0;
           height: 1.5px;
-          background: linear-gradient(90deg, #C89D54, #1E5B63);
+          background: linear-gradient(90deg, #C5A46D, #762B3D);
           transition: width 0.26s ease;
         }
         .nav-link-item:hover::after {
           width: 100%;
         }
         .lang-select option {
-          background: #F9FBF9;
-          color: #1E5B63;
+          background: #FFF8ED;
+          color: #762B3D;
         }
         @media (max-width: 900px) {
           .navbar-row {
@@ -248,6 +248,11 @@ export function Navbar() {
             padding: 0 !important;
             width: 2.05rem;
             height: 2.05rem;
+          }
+        }
+        @media (max-width: 350px) {
+          .nav-brand-title {
+            font-size: 0.85rem;
           }
         }
       `}</style>

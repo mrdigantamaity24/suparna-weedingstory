@@ -16,8 +16,8 @@ export function Footer() {
         position: "relative",
         paddingTop: "4.5rem",
         paddingBottom: "2.75rem",
-        background: "linear-gradient(180deg, #F9FBF9 0%, #F1F6F4 60%, #F5E6E8 100%)",
-        borderTop: "1px solid rgba(200, 157, 84, 0.35)",
+        background: "linear-gradient(180deg, #FFF8ED 0%, #FBEDE2 60%, #F4DFD1 100%)",
+        borderTop: "1px solid rgba(197, 164, 109, 0.3)",
         overflow: "hidden",
       }}
     >
@@ -34,7 +34,7 @@ export function Footer() {
             style={{
               fontSize: "clamp(1.35rem, 3.2vw, 2rem)",
               fontWeight: 600,
-              color: "#1E5B63",
+              color: "#762B3D",
               lineHeight: 1.55,
               maxWidth: "680px",
               marginInline: "auto",
@@ -53,13 +53,13 @@ export function Footer() {
               gap: "0.55rem",
               fontSize: "clamp(1.6rem, 3.6vw, 2.25rem)",
               fontWeight: 700,
-              color: "#134047",
+              color: "#541B29",
               marginTop: "0.35rem",
             }}
           >
-            <Heart size={20} color="#1E5B63" fill="#E8B4B8" />
+            <Heart size={20} color="#762B3D" fill="#D9A0A4" />
             <span>{t.signature}</span>
-            <Heart size={20} color="#1E5B63" fill="#E8B4B8" />
+            <Heart size={20} color="#762B3D" fill="#D9A0A4" />
           </div>
         </motion.div>
 
@@ -77,15 +77,15 @@ export function Footer() {
           style={{
             marginTop: "1.75rem",
             paddingTop: "1.35rem",
-            borderTop: "1px dashed rgba(200, 157, 84, 0.55)",
+            borderTop: "1px dashed rgba(197, 164, 109, 0.55)",
             maxWidth: "520px",
             marginInline: "auto",
           }}
         >
-          <p className="font-serif-bn" style={{ fontSize: "1.12rem", fontWeight: 600, color: "#1E5B63" }}>
+          <p className="font-serif-bn" style={{ fontSize: "1.12rem", fontWeight: 600, color: "#762B3D" }}>
             {t.signOff}
           </p>
-          <p style={{ marginTop: "0.3rem", fontSize: "0.86rem", color: "#577074" }}>
+          <p style={{ marginTop: "0.3rem", fontSize: "0.86rem", color: "#6E5056" }}>
             {t.dateReminder}
           </p>
         </div>

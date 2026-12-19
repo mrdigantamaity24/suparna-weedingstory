@@ -183,16 +183,16 @@ export function MusicToggle({ scrolled = false }) {
           fontSize: "0.82rem",
           fontWeight: 500,
           whiteSpace: "nowrap",
-          border: `1px solid ${scrolled ? "rgba(30, 91, 99, 0.28)" : "rgba(200, 157, 84, 0.58)"}`,
+          border: `1px solid ${scrolled ? "rgba(118, 43, 61, 0.25)" : "rgba(197, 164, 109, 0.55)"}`,
           background: isPlaying
-            ? "rgba(30, 91, 99, 0.92)"
+            ? "rgba(118, 43, 61, 0.92)"
             : scrolled
-              ? "rgba(249, 251, 249, 0.94)"
-              : "rgba(249, 251, 249, 0.82)",
-          color: isPlaying ? "#F9FBF9" : "#1E5B63",
+              ? "rgba(255, 248, 237, 0.92)"
+              : "rgba(255, 248, 237, 0.78)",
+          color: isPlaying ? "#FFF8ED" : "#762B3D",
           backdropFilter: "blur(8px)",
           transition: "all 0.28s ease",
-          boxShadow: isPlaying ? "0 6px 18px rgba(30, 91, 99, 0.25)" : "none",
+          boxShadow: isPlaying ? "0 6px 18px rgba(118, 43, 61, 0.25)" : "none",
         }}
       >
         {isPlaying ? <Volume2 size={15} /> : <VolumeX size={15} />}
@@ -221,7 +221,7 @@ export function MusicToggle({ scrolled = false }) {
                   justifyContent: "center",
                   padding: "1.25rem",
                   background:
-                    "radial-gradient(circle at 50% 40%, rgba(249, 251, 249, 0.92) 0%, rgba(239, 245, 243, 0.95) 55%, rgba(30, 91, 99, 0.22) 100%)",
+                    "radial-gradient(circle at 50% 40%, rgba(255, 248, 237, 0.92) 0%, rgba(249, 239, 224, 0.95) 55%, rgba(84, 27, 41, 0.28) 100%)",
                   backdropFilter: "blur(12px)",
                   WebkitBackdropFilter: "blur(12px)",
                   cursor: "pointer",
@@ -237,10 +237,10 @@ export function MusicToggle({ scrolled = false }) {
                     width: "min(480px, 100%)",
                     padding: "clamp(1.75rem, 4vw, 2.75rem) clamp(1.25rem, 3.5vw, 2.25rem)",
                     textAlign: "center",
-                    boxShadow: "0 28px 70px -16px rgba(19, 64, 71, 0.28)",
+                    boxShadow: "0 28px 70px -16px rgba(64, 18, 30, 0.35)",
                   }}
                 >
-                  <CornerFiligree style={{ position: "absolute", top: 12, left: 12, width: 42, height: 42, opacity: 0.72 }} />
+                  <CornerFiligree style={{ position: "absolute", top: 12, left: 12, width: 42, height: 42, opacity: 0.7 }} />
                   <CornerFiligree
                     style={{
                       position: "absolute",
@@ -248,7 +248,7 @@ export function MusicToggle({ scrolled = false }) {
                       right: 12,
                       width: 42,
                       height: 42,
-                      opacity: 0.72,
+                      opacity: 0.7,
                       transform: "scaleX(-1)",
                     }}
                   />
@@ -259,7 +259,7 @@ export function MusicToggle({ scrolled = false }) {
                       left: 12,
                       width: 42,
                       height: 42,
-                      opacity: 0.72,
+                      opacity: 0.7,
                       transform: "scaleY(-1)",
                     }}
                   />
@@ -270,7 +270,7 @@ export function MusicToggle({ scrolled = false }) {
                       right: 12,
                       width: 42,
                       height: 42,
-                      opacity: 0.72,
+                      opacity: 0.7,
                       transform: "scale(-1, -1)",
                     }}
                   />
@@ -279,7 +279,7 @@ export function MusicToggle({ scrolled = false }) {
                     <MangalGhatCrest style={{ width: 70, height: 64 }} />
                   </div>
 
-                  <p style={{ fontSize: "0.86rem", fontWeight: 600, color: "#1E5B63", letterSpacing: "0.03em" }}>
+                  <p style={{ fontSize: "0.86rem", fontWeight: 600, color: "#762B3D", letterSpacing: "0.03em" }}>
                     {entrance.eyebrow}
                   </p>
 
@@ -289,7 +289,7 @@ export function MusicToggle({ scrolled = false }) {
                       marginTop: "0.45rem",
                       fontSize: "clamp(1.55rem, 4.5vw, 2.15rem)",
                       fontWeight: 700,
-                      color: "#134047",
+                      color: "#541B29",
                       lineHeight: 1.28,
                     }}
                   >
@@ -298,7 +298,7 @@ export function MusicToggle({ scrolled = false }) {
 
                   <AlpanaDivider style={{ width: "min(200px, 72%)", marginBlock: "0.55rem" }} />
 
-                  <p style={{ fontSize: "0.94rem", color: "#577074", marginBottom: "1.45rem" }}>
+                  <p style={{ fontSize: "0.94rem", color: "#6E5056", marginBottom: "1.45rem" }}>
                     {entrance.datePlace}
                   </p>
 
@@ -318,19 +318,19 @@ export function MusicToggle({ scrolled = false }) {
                       gap: "0.55rem",
                       padding: "0.85rem 1.8rem",
                       borderRadius: "999px",
-                      background: "linear-gradient(135deg, #1E5B63 0%, #134047 100%)",
-                      color: "#F9FBF9",
-                      border: "1.5px solid #C89D54",
+                      background: "linear-gradient(135deg, #762B3D 0%, #541B29 100%)",
+                      color: "#FFF8ED",
+                      border: "1.5px solid #C5A46D",
                       fontSize: "1.05rem",
                       fontWeight: 700,
-                      boxShadow: "0 14px 30px -8px rgba(30, 91, 99, 0.42)",
+                      boxShadow: "0 14px 30px -8px rgba(118, 43, 61, 0.48)",
                     }}
                   >
-                    <Music size={17} color="#E7CFA0" />
+                    <Music size={17} color="#E7C88B" />
                     <span>{entrance.openButton}</span>
                   </motion.button>
 
-                  <p style={{ marginTop: "0.85rem", fontSize: "0.8rem", color: "#577074" }}>
+                  <p style={{ marginTop: "0.85rem", fontSize: "0.8rem", color: "#72555B" }}>
                     {entrance.hint}
                   </p>
 
@@ -341,7 +341,7 @@ export function MusicToggle({ scrolled = false }) {
                       marginTop: "0.65rem",
                       background: "transparent",
                       border: "none",
-                      color: "#577074",
+                      color: "#8A5D65",
                       fontSize: "0.8rem",
                       textDecoration: "underline",
                       padding: "0.25rem 0.5rem",

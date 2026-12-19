@@ -42,7 +42,7 @@ export function Hero() {
         justifyContent: "center",
         overflow: "hidden",
         background:
-          "radial-gradient(circle at 50% 18%, rgba(232, 180, 184, 0.34) 0%, rgba(249, 251, 249, 0.96) 58%, #F9FBF9 100%)",
+          "radial-gradient(circle at 50% 18%, rgba(243, 216, 199, 0.65) 0%, rgba(255, 248, 237, 0.96) 58%, #FFF8ED 100%)",
       }}
     >
       <div
@@ -54,7 +54,7 @@ export function Hero() {
           width: "380px",
           height: "380px",
           borderRadius: "999px",
-          background: "radial-gradient(circle, rgba(232,180,184,0.28) 0%, transparent 70%)",
+          background: "radial-gradient(circle, rgba(217,160,164,0.22) 0%, transparent 70%)",
           pointerEvents: "none",
         }}
       />
@@ -67,7 +67,7 @@ export function Hero() {
           width: "420px",
           height: "420px",
           borderRadius: "999px",
-          background: "radial-gradient(circle, rgba(140,174,155,0.24) 0%, transparent 70%)",
+          background: "radial-gradient(circle, rgba(167,181,154,0.22) 0%, transparent 70%)",
           pointerEvents: "none",
         }}
       />
@@ -91,7 +91,7 @@ export function Hero() {
           >
             <CornerFiligree
               className="hidden-xs"
-              style={{ position: "absolute", top: 0, left: 0, width: 56, height: 56, opacity: 0.72 }}
+              style={{ position: "absolute", top: 0, left: 0, width: 56, height: 56, opacity: 0.7 }}
             />
             <CornerFiligree
               className="hidden-xs"
@@ -101,7 +101,7 @@ export function Hero() {
                 right: 0,
                 width: 56,
                 height: 56,
-                opacity: 0.72,
+                opacity: 0.7,
                 transform: "scaleX(-1)",
               }}
             />
@@ -122,7 +122,7 @@ export function Hero() {
               style={{ marginBottom: "0.65rem" }}
             >
               <span className="section-eyebrow">
-                <Sparkles size={14} color="#C89D54" />
+                <Sparkles size={14} color="#C5A46D" />
                 <span>{t.eyebrow}</span>
               </span>
             </motion.div>
@@ -135,7 +135,7 @@ export function Hero() {
                 fontFamily: "var(--font-serif-bn)",
                 fontSize: "clamp(2.4rem, 6vw, 4.2rem)",
                 fontWeight: 700,
-                color: "#1E5B63",
+                color: "#762B3D",
                 letterSpacing: "0.02em",
                 lineHeight: 1.2,
               }}
@@ -161,7 +161,7 @@ export function Hero() {
             >
               <span
                 className="font-serif-bn"
-                style={{ fontSize: "clamp(0.98rem, 3.8vw, 2.75rem)", fontWeight: 600, color: "#134047" }}
+                style={{ fontSize: "clamp(0.98rem, 3.8vw, 2.75rem)", fontWeight: 600, color: "#4F1E2A" }}
               >
                 {t.groomName}
               </span>
@@ -174,10 +174,10 @@ export function Hero() {
                   width: "clamp(1.45rem, 4vw, 2.4rem)",
                   height: "clamp(1.45rem, 4vw, 2.4rem)",
                   borderRadius: "999px",
-                  border: "1px solid rgba(200, 157, 84, 0.78)",
-                  background: "rgba(232, 180, 184, 0.34)",
+                  border: "1px solid rgba(197, 164, 109, 0.75)",
+                  background: "rgba(243, 216, 199, 0.5)",
                   fontSize: "clamp(0.8rem, 2.1vw, 1.15rem)",
-                  color: "#1E5B63",
+                  color: "#762B3D",
                   fontWeight: 600,
                   flexShrink: 0,
                 }}
@@ -186,7 +186,7 @@ export function Hero() {
               </span>
               <span
                 className="font-serif-bn"
-                style={{ fontSize: "clamp(0.98rem, 3.8vw, 2.75rem)", fontWeight: 600, color: "#134047" }}
+                style={{ fontSize: "clamp(0.98rem, 3.8vw, 2.75rem)", fontWeight: 600, color: "#4F1E2A" }}
               >
                 {t.brideName}
               </span>
@@ -199,7 +199,7 @@ export function Hero() {
               style={{
                 marginTop: "1rem",
                 fontSize: "clamp(1rem, 2.2vw, 1.18rem)",
-                color: "#4B6569",
+                color: "#5F3F46",
                 maxWidth: "640px",
                 marginInline: "auto",
                 lineHeight: 1.8,
@@ -234,30 +234,17 @@ export function Hero() {
                   gap: "0.55rem",
                   padding: "0.78rem 1.75rem",
                   borderRadius: "999px",
-                  background: "linear-gradient(135deg, #1E5B63 0%, #134047 100%)",
-                  color: "#F9FBF9",
-                  border: "2px solid #C89D54",
-                  boxShadow: "0 14px 32px -8px rgba(30, 91, 99, 0.36), 0 0 0 4px rgba(200, 157, 84, 0.18)",
+                  background: "linear-gradient(135deg, #762B3D 0%, #541B29 100%)",
+                  color: "#FFF8ED",
+                  border: "2px solid #C5A46D",
+                  boxShadow: "0 14px 32px -8px rgba(118, 43, 61, 0.48), 0 0 0 4px rgba(197, 164, 109, 0.18)",
                   fontSize: "clamp(1.04rem, 2.4vw, 1.28rem)",
                   fontWeight: 700,
                 }}
               >
-                <CalendarHeart size={20} color="#E7CFA0" />
+                <CalendarHeart size={20} color="#E7C88B" />
                 <span>{t.primaryDateCta}</span>
               </motion.button>
-
-              <span
-                style={{
-                  fontSize: "0.88rem",
-                  color: "#577074",
-                  background: "rgba(255, 255, 255, 0.85)",
-                  border: "1px solid rgba(200, 157, 84, 0.42)",
-                  padding: "0.25rem 0.95rem",
-                  borderRadius: "999px",
-                }}
-              >
-                {t.secondaryDateNote}
-              </span>
             </motion.div>
           </div>
         </motion.div>
@@ -290,14 +277,14 @@ export function Hero() {
               gap: "0.2rem",
               background: "transparent",
               border: "none",
-              color: "#1E5B63",
+              color: "#762B3D",
               fontSize: "0.85rem",
               fontWeight: 500,
               padding: "0.5rem 1rem",
             }}
           >
             <span>{t.scrollHint}</span>
-            <ChevronDown size={20} color="#C89D54" />
+            <ChevronDown size={20} color="#C5A46D" />
           </motion.button>
         </motion.div>
       </div>

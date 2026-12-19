@@ -30,7 +30,7 @@ export function WeddingDate() {
           style={{ textAlign: "center", marginBottom: "2.75rem" }}
         >
           <span className="section-eyebrow">
-            <Calendar size={14} color="#1E5B63" />
+            <Calendar size={14} color="#762B3D" />
             <span>{t.eyebrow}</span>
           </span>
           <h2 className="section-heading">{t.heading}</h2>
@@ -44,7 +44,7 @@ export function WeddingDate() {
           transition={{ duration: 0.8 }}
           className="parchment-card wedding-date-card"
         >
-          <CornerFiligree style={{ position: "absolute", top: 12, left: 12, width: 48, height: 48, opacity: 0.65 }} />
+          <CornerFiligree style={{ position: "absolute", top: 12, left: 12, width: 48, height: 48, opacity: 0.6 }} />
           <CornerFiligree
             style={{
               position: "absolute",
@@ -52,7 +52,7 @@ export function WeddingDate() {
               right: 12,
               width: 48,
               height: 48,
-              opacity: 0.65,
+              opacity: 0.6,
               transform: "scaleX(-1)",
             }}
           />
@@ -65,9 +65,9 @@ export function WeddingDate() {
                 style={{
                   fontSize: "0.88rem",
                   fontWeight: 700,
-                  color: "#1E5B63",
-                  background: "rgba(232, 180, 184, 0.34)",
-                  border: "1px solid rgba(200, 157, 84, 0.55)",
+                  color: "#762B3D",
+                  background: "rgba(217, 160, 164, 0.3)",
+                  border: "1px solid rgba(197, 164, 109, 0.55)",
                   padding: "0.25rem 0.9rem",
                   borderRadius: "999px",
                 }}
@@ -80,7 +80,7 @@ export function WeddingDate() {
                 style={{
                   fontSize: "clamp(2.15rem, 4.6vw, 3.1rem)",
                   fontWeight: 700,
-                  color: "#1E5B63",
+                  color: "#762B3D",
                   lineHeight: 1.24,
                   marginTop: "0.55rem",
                 }}
@@ -94,42 +94,28 @@ export function WeddingDate() {
                   display: "inline-flex",
                   alignItems: "center",
                   gap: "0.45rem",
-                  padding: "0.42rem 1.2rem",
+                  padding: "0.38rem 1.15rem",
                   borderRadius: "999px",
-                  background: "linear-gradient(135deg, #E2F0ED 0%, #F7FBF9 55%, #F8E9EC 100%)",
-                  border: "1.5px solid #C89D54",
-                  color: "#134047",
-                  fontWeight: 700,
+                  background: "linear-gradient(135deg, #762B3D, #581D2C)",
+                  border: "1px solid #C5A46D",
+                  color: "#FFF8ED",
+                  fontWeight: 600,
                   fontSize: "0.94rem",
-                  boxShadow: "0 8px 18px -6px rgba(30, 91, 99, 0.14)",
+                  boxShadow: "0 8px 18px -6px rgba(118, 43, 61, 0.4)",
                 }}
               >
-                <HeartHandshake size={16} color="#1E5B63" />
+                <HeartHandshake size={16} color="#E7C88B" />
                 <span>{t.primaryPill}</span>
               </div>
 
-              <div
-                style={{
-                  marginTop: "1.15rem",
-                  padding: "0.6rem 1.05rem",
-                  borderRadius: "14px",
-                  background: "rgba(255, 255, 255, 0.86)",
-                  border: "1px dashed rgba(200, 157, 84, 0.55)",
-                  fontSize: "0.9rem",
-                  color: "#577074",
-                }}
-              >
-                {t.secondaryNote}
-              </div>
-
-              <p style={{ marginTop: "0.9rem", color: "#4B6569", fontSize: "0.95rem", lineHeight: 1.75, maxWidth: "340px" }}>
+              <p style={{ marginTop: "1.05rem", color: "#5F3F46", fontSize: "0.95rem", lineHeight: 1.75, maxWidth: "340px" }}>
                 {t.primaryDescription}
               </p>
             </div>
 
             <div className="calendar-box">
               <div className="calendar-header">
-                <span className="font-serif-bn" style={{ fontWeight: 700, fontSize: "1.22rem", color: "#1E5B63" }}>
+                <span className="font-serif-bn" style={{ fontWeight: 700, fontSize: "1.22rem", color: "#762B3D" }}>
                   {t.calendarMonthTitle}
                 </span>
               </div>
@@ -148,18 +134,14 @@ export function WeddingDate() {
                     return <div key={`empty-${idx}`} className="calendar-cell empty" />;
                   }
                   const isWedding = day === 29;
-                  const isReception = day === 31;
 
                   return (
                     <div
                       key={day}
-                      className={`calendar-cell ${isWedding ? "is-wedding-primary" : ""} ${
-                        isReception ? "is-reception-subtle" : ""
-                      }`}
+                      className={`calendar-cell ${isWedding ? "is-wedding-primary" : ""}`}
                     >
                       <span>{fmtDigits(day)}</span>
                       {isWedding && <span className="cell-tag primary">{t.weddingSealLabel}</span>}
-                      {isReception && <span className="cell-tag subtle">{t.receptionSealLabel}</span>}
                     </div>
                   );
                 })}
@@ -168,9 +150,6 @@ export function WeddingDate() {
               <div className="calendar-legend">
                 <span className="legend-item strong">
                   <span className="legend-dot wedding-primary" /> {t.legendWedding}
-                </span>
-                <span className="legend-item">
-                  <span className="legend-dot reception-subtle" /> {t.legendReception}
                 </span>
               </div>
             </div>
@@ -200,11 +179,11 @@ export function WeddingDate() {
           margin-bottom: 0.5rem;
         }
         .calendar-box {
-          background: rgba(255, 255, 255, 0.92);
-          border: 1px solid rgba(200, 157, 84, 0.45);
+          background: rgba(255, 253, 249, 0.9);
+          border: 1px solid rgba(197, 164, 109, 0.45);
           border-radius: 20px;
           padding: 1.35rem 1.25rem;
-          box-shadow: inset 0 0 24px rgba(232, 180, 184, 0.16);
+          box-shadow: inset 0 0 24px rgba(243, 216, 199, 0.25);
         }
         .calendar-header {
           display: flex;
@@ -212,7 +191,7 @@ export function WeddingDate() {
           align-items: center;
           padding-bottom: 0.75rem;
           margin-bottom: 0.75rem;
-          border-bottom: 1px dashed rgba(200, 157, 84, 0.55);
+          border-bottom: 1px dashed rgba(197, 164, 109, 0.55);
         }
         .calendar-weekdays,
         .calendar-days {
@@ -224,7 +203,7 @@ export function WeddingDate() {
         .calendar-weekday {
           font-size: 0.8rem;
           font-weight: 600;
-          color: #1E5B63;
+          color: #762B3D;
           padding-bottom: 0.35rem;
         }
         .calendar-cell {
@@ -236,23 +215,23 @@ export function WeddingDate() {
           justify-content: center;
           border-radius: 12px;
           font-size: 0.95rem;
-          color: #2C4347;
+          color: #4A3237;
           font-weight: 500;
         }
         .calendar-cell.is-wedding-primary {
-          background: linear-gradient(135deg, #1E5B63, #134047);
-          color: #F9FBF9;
+          background: linear-gradient(135deg, #762B3D, #541B29);
+          color: #FFF8ED;
           font-weight: 700;
-          border: 2px solid #C89D54;
-          box-shadow: 0 8px 22px -5px rgba(30, 91, 99, 0.48), 0 0 0 3px rgba(200, 157, 84, 0.25);
+          border: 2px solid #C5A46D;
+          box-shadow: 0 8px 22px -5px rgba(118, 43, 61, 0.58), 0 0 0 3px rgba(197, 164, 109, 0.28);
           transform: scale(1.09);
           z-index: 2;
         }
         .calendar-cell.is-reception-subtle {
-          background: rgba(232, 180, 184, 0.28);
-          color: #577074;
+          background: rgba(243, 216, 199, 0.35);
+          color: #72555B;
           font-weight: 600;
-          border: 1px dashed rgba(200, 157, 84, 0.72);
+          border: 1px dashed rgba(197, 164, 109, 0.65);
         }
         .cell-tag {
           font-size: 0.5rem;
@@ -260,11 +239,11 @@ export function WeddingDate() {
           margin-top: 2px;
         }
         .cell-tag.primary {
-          color: #F3DCB0;
+          color: #F6DFB0;
           font-weight: 600;
         }
         .cell-tag.subtle {
-          color: #577074;
+          color: #72555B;
         }
         .calendar-legend {
           display: flex;
@@ -273,9 +252,9 @@ export function WeddingDate() {
           gap: 0.75rem 1.25rem;
           margin-top: 1.05rem;
           padding-top: 0.75rem;
-          border-top: 1px dashed rgba(200, 157, 84, 0.42);
+          border-top: 1px dashed rgba(197, 164, 109, 0.4);
           font-size: 0.8rem;
-          color: #4B6569;
+          color: #5F3F46;
         }
         .legend-item {
           display: inline-flex;
@@ -284,7 +263,7 @@ export function WeddingDate() {
         }
         .legend-item.strong {
           font-weight: 700;
-          color: #1E5B63;
+          color: #762B3D;
         }
         .legend-dot {
           width: 11px;
@@ -293,12 +272,12 @@ export function WeddingDate() {
           display: inline-block;
         }
         .legend-dot.wedding-primary {
-          background: #1E5B63;
-          border: 1.5px solid #C89D54;
+          background: #762B3D;
+          border: 1.5px solid #C5A46D;
         }
         .legend-dot.reception-subtle {
-          background: rgba(232, 180, 184, 0.45);
-          border: 1px dashed #C89D54;
+          background: rgba(243, 216, 199, 0.65);
+          border: 1px dashed #C5A46D;
         }
         @media (max-width: 780px) {
           .wedding-date-card {
